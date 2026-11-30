@@ -224,7 +224,7 @@ const councils: Council[] = [
     slug: "barnet",
     visibility: "public",
     contact: "https://www.barnet.gov.uk/your-council/contact-council",
-    dataSource: "bops",
+    dataSource: "external",
     publicComments: true,
     specialistComments: false,
     pageContent: {
