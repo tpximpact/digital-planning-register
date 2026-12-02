@@ -17,7 +17,13 @@
 
 import Link from "next/link";
 
-export const ContentError = () => {
+export const ContentError = ({
+  digest,
+  reset,
+}: {
+  digest?: string;
+  reset?: () => void;
+}) => {
   const links = [
     {
       href: "/",
@@ -56,6 +62,12 @@ export const ContentError = () => {
               ))}
             </ul>
           )}
+          {reset && (
+            <button type="button" className="govuk-button" onClick={reset}>
+              Try again
+            </button>
+          )}
+          {digest && <p className="govuk-body-s">Error reference: {digest}</p>}
         </div>
       </div>
     </>
